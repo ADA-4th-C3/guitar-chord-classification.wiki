@@ -1,4 +1,4 @@
-## Chord Classification
+## Chord Classification with CNN
 This is a model that classifies guitar chord sounds based on [chroma features](https://en.wikipedia.org/wiki/Chroma_feature) and CNN.
 
 ## Chord Chroma Features
