@@ -1,4 +1,4 @@
-## Chord Classification with CNN
+## Chord Classification with Regression
 This is a model that classifies guitar chord sounds based on [chroma features](https://en.wikipedia.org/wiki/Chroma_feature) and Regression.
 
 ## Chord Chroma Features
